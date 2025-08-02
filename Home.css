@@ -1,0 +1,61 @@
+
+/* .container{
+    border: 5px solid black;
+}
+
+.row{
+    border: 2px solid green;
+}
+
+.col{
+    border: 2px solid red;
+} */
+
+#header{
+    padding: auto;
+    line-height: 220px;
+    background: linear-gradient(15deg, blue, skyblue);
+    height: 100px;
+    color: white;
+    font-size:500pt;
+    font-family:Monsieur La Doulaise;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    margin-bottom: 3px;
+}
+#lg{
+    height: 70px;
+    width: 70px;
+    margin-right: 20px;
+
+}
+#nav{
+    margin-bottom: 3px;
+}
+#craousel{
+    margin-bottom: 5px;
+}
+#ft{
+    margin-top: 3px;
+}
+#box{
+    border:none;
+    height: 300px;
+    width: 200px;
+    display: none;
+    position: absolute;
+    z-index: 1;
+    top: 81px;
+    left: 800px;
+    background-color: rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+
+}
+/* #bsk{
+    color: skyblue;
+} */
+#n{
+    z-index: 1;
+}
